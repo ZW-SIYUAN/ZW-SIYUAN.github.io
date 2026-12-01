@@ -43,7 +43,7 @@ cv:
           - Yi He
         publisher: "AAAI Conference on Artificial Intelligence (AAAI)"
         releaseDate: 2027
-        summary: "Under review. Introduces Dynamic Mechanism Fidelity (DMF) for evaluating nonstationary tabular generation, and DyMeG, a mechanism-guided generator that routes each generation step through shared or shifted low-rank adapters."
+        summary: "Accepted to AAAI 2027. Introduces Dynamic Mechanism Fidelity (DMF) for evaluating nonstationary tabular generation, and DyMeG, a mechanism-guided generator that routes each generation step through shared or shifted low-rank adapters."
 
       - title: "From Rules to Rows: Exact Constrained Decoding for LLM-Based Tabular Synthesis"
         authors:

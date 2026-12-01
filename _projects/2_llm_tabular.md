@@ -15,4 +15,4 @@ This project studies synthetic tabular data that span multiple environments, whe
 - **Dynamic Mechanism-Guided Generation (DyMeG):** uses predictive contexts and selectively routes generation through shared or shifted low-rank adapters.
 - **Evaluation:** controlled structural causal models and real multi-environment tables test whether generators preserve mechanism changes.
 
-**Manuscript:** _Dynamic Mechanism Fidelity for Nonstationary Tabular Data: Evaluation and Mechanism-Guided Generation_ — Zhili Wang, Chen Zhao, Yi He. Under review at AAAI 2027.
+**Paper:** _Dynamic Mechanism Fidelity for Nonstationary Tabular Data: Evaluation and Mechanism-Guided Generation_ — Zhili Wang, Chen Zhao, Yi He. Accepted to AAAI 2027.
