@@ -18,6 +18,6 @@ TabCD enforces declared row-level constraints while an LLM-based tabular generat
 
 **Code:** the public repository includes the rule compiler, exact projections, token masks, reuse, a GReaT bridge, and runnable Syn-Affine and Computer Hardware examples.
 
-**Manuscript:** _From Rules to Rows: Exact Constrained Decoding for LLM-Based Tabular Synthesis_ — Zhili Wang, Heitor Murilo Gomes, Xingquan Zhu, and Yi He. Under review at ICDE 2027 (Round 2).
+**Manuscript:** _From Rules to Rows: Exact Constrained Decoding for LLM-Based Tabular Synthesis_ — Zhili Wang, Heitor Murilo Gomes, Xingquan Zhu, and Yi He. Under review at VLDB (PVLDB).
 
 [View code on GitHub](https://github.com/ZW-SIYUAN/TabCD) · [Publication details]({{ '/publications/' | relative_url }}#wang2027tabcd)

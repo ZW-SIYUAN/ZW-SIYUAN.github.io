@@ -51,10 +51,10 @@ cv:
           - Heitor Murilo Gomes
           - Xingquan Zhu
           - Yi He
-        publisher: "IEEE International Conference on Data Engineering (ICDE)"
+        publisher: "Proceedings of the VLDB Endowment (PVLDB)"
         releaseDate: 2027
         url: https://zw-siyuan.github.io/projects/tabcd/
-        summary: "Under review (ICDE 2027, Round 2). Introduces TabCD, exact constrained decoding for LLM-based tabular synthesis that masks infeasible tokens and reuses feasibility checks to enforce row-level constraints efficiently."
+        summary: "Under review (VLDB). Introduces TabCD, exact constrained decoding for LLM-based tabular synthesis that masks infeasible tokens and reuses feasibility checks to enforce row-level constraints efficiently."
 
       - title: "OpenMOA: A Python Library for Utilitarian Online Learning"
         authors:
