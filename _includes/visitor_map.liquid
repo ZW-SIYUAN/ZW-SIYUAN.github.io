@@ -1,0 +1,37 @@
+{% assign stats_id = page.visitor_map.stats_id | strip %}
+{% assign widget_id = page.visitor_map.widget_id | strip %}
+{% if stats_id != '' and widget_id != '' %}
+  <figure class="visitor-map" aria-label="Homepage views">
+    <a
+      href="https://mapmyvisitors.com/web/{{ stats_id | escape }}"
+      title="View detailed homepage statistics"
+      rel="noopener noreferrer"
+    >
+      {% comment %}The image request counts the view. Use t=tt for the lifetime total and load even when the map is below the fold.{% endcomment %}
+      <img
+        src="https://mapmyvisitors.com/map.png?d={{ widget_id | escape }}&amp;cl=cbd2dc&amp;co=ffffff&amp;ct=374151&amp;cmo=8f248c&amp;cmn=b509ac&amp;w=352&amp;t=tt"
+        width="352"
+        height="185"
+        alt="World map of homepage visits. Open detailed statistics on MapMyVisitors."
+        loading="eager"
+        fetchpriority="low"
+        decoding="async"
+        referrerpolicy="origin"
+        onerror="this.replaceWith('View homepage statistics on MapMyVisitors ↗')"
+      >
+    </a>
+    <figcaption>
+      <details>
+        <summary>Visitor statistics and privacy</summary>
+        <p>
+          MapMyVisitors counts each time this map loads, including repeat visits. It records your IP address, visit time, browser and referral
+          information. The public map shows your approximate location based on your IP address.
+        </p>
+        <p>
+          <a href="https://mapmyvisitors.com/b/policy" rel="noopener noreferrer">MapMyVisitors privacy policy</a>
+          · <a href="mailto:{{ site.data.socials.email | escape }}">Contact me</a>
+        </p>
+      </details>
+    </figcaption>
+  </figure>
+{% endif %}

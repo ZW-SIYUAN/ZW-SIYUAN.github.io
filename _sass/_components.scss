@@ -322,6 +322,54 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+// Homepage visitor map
+
+.visitor-map {
+  max-width: 22rem;
+  margin: 2rem auto 0;
+  text-align: center;
+  font-size: 0.875rem;
+
+  > a {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 352 / 185;
+    background-color: var(--global-bg-color);
+    isolation: isolate;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  // Reuse the same image so that switching themes never counts another view.
+  html[data-theme="dark"] & img {
+    filter: invert(1) hue-rotate(180deg) brightness(1.45);
+    mix-blend-mode: screen;
+  }
+
+  summary {
+    width: fit-content;
+    margin: 0.5rem auto 0;
+    font-size: 0.8125rem;
+    cursor: pointer;
+    opacity: 0.72;
+
+    &:hover,
+    &:focus-visible {
+      opacity: 1;
+      text-decoration: underline;
+    }
+  }
+
+  p {
+    margin: 0.5rem 0 0;
+    text-align: left;
+  }
+}
+
 .wechat-modal {
   display: none;
   position: fixed;
