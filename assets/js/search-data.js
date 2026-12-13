@@ -73,11 +73,11 @@ ninja.data = [{
           description: "A Python Library for Utilitarian Online Learning",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_openmoa/";
-            },},{id: "projects-llm-for-tabular-data-generation",
-          title: 'LLM for Tabular Data Generation',
-          description: "Leveraging causal structure for high-fidelity synthetic tabular data",
+            },},{id: "projects-dmf-dymeg",
+          title: 'DMF-DyMeG',
+          description: "Evaluating and generating nonstationary tables with sparse mechanism shifts",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2_llm_tabular/";
+              window.location.href = "/projects/dmf-dymeg/";
             },},{id: "projects-online-learning-from-heterogeneous-data-streams",
           title: 'Online Learning from Heterogeneous Data Streams',
           description: "Learning under irregular, drifting, and heterogeneous streaming conditions",
