@@ -1,7 +1,8 @@
 ---
-layout: page
-title: LLM for Tabular Data Generation
-description: Leveraging causal structure for high-fidelity synthetic tabular data
+layout: dmf-dymeg
+permalink: /projects/dmf-dymeg/
+title: DMF-DyMeG
+description: Evaluating and generating nonstationary tables with sparse mechanism shifts
 img: assets/img/publication_preview/dymeg.png
 importance: 2
 category: research
