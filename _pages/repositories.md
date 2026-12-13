@@ -2,7 +2,7 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: Research software and tools for online learning, synthetic data, and paper discovery.
+description: Research software for synthetic tabular data and online learning.
 nav: true
 nav_order: 4
 ---
